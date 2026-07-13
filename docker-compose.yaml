@@ -1,0 +1,7 @@
+services:
+  bot:
+    build: .
+    container_name: my_kwork_bot
+    restart: always  # Если бот упадет, Docker сам его перезапустит!
+    env_file:
+      - .env  # Сюда мы потом спрячем токен, чтобы не светить его в коде
